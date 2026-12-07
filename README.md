@@ -8,6 +8,36 @@ I built this project to understand how data moves from APIs into a data pipeline
 
 I also deployed the extraction and transformation workflow on an AWS EC2 Linux instance and automated it using Cron.
 
+## Technologies & Tools Used
+
+### Programming Languages
+- Python
+- SQL
+- Bash (Linux commands and Cron configuration)
+
+### Python Libraries
+- Requests – API data extraction
+- Pandas – Data cleaning and transformation
+- Boto3 – AWS S3 file uploads
+
+### Database
+- MySQL
+- MySQL Workbench
+
+### AWS Services
+- Amazon S3 – Cloud storage
+- Amazon EC2 – Running the pipeline
+- AWS IAM – Access permissions and roles
+
+### Development & Automation Tools
+- Visual Studio Code – Python development
+- KiTTY – SSH connection to EC2
+- WinSCP – Project file transfer to EC2
+- Linux – Server environment
+- Cron – Daily pipeline scheduling
+- Git – Version control
+- GitHub – Source code hosting and documentation
+
 ## Architecture
 
 ```text
